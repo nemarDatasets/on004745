@@ -22,7 +22,7 @@ The BIDS validator went from 6 errors + 115 warnings to 0 errors + 79 warnings. 
 
 **Dataset description (`dataset_description.json`)**
 - Added `DatasetType: "raw"` so the dataset is validated as raw data rather than a derivative.
-- Updated `BIDSVersion` from `1.2` to `1.11.1` (the version the current validator checks against).
+- Updated `BIDSVersion` from `1.8.0` to `1.11.1` (the version the current validator checks against).
 - `GeneratedBy` was left absent, exactly as the source published it — nothing was added there.
 
 **Remaining warnings (79) — left on purpose**
