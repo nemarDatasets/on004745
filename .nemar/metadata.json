@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "8-Channel SSVEP EEG Dataset with Artifact Trials",
-  "description": "An 8-channel wearable EEG dataset of steady-state visual evoked potentials (SSVEP) recorded from 6 participants. Stimulation was delivered at 2 Hz, 4 Hz and 8 Hz. Each participant completed trials while staying still and trials with voluntary head/neck and eye movements, so the recordings include both clean and artifact-contaminated data.",
-  "methods_description": "Six participants performed SSVEP tasks with visual stimulation at three frequencies (2, 4, and 8 Hz). For each frequency they completed three trials remaining as static as possible and three trials with voluntary head/neck and eye movements to induce artifacts.",
+  "description": "An 8-channel wearable EEG dataset of steady-state visual evoked potentials (SSVEP) recorded from 6 participants viewing stimulation at 2, 4 and 8 Hz. For each frequency, participants completed three trials while remaining as still as possible and three trials with voluntary head/neck and eye movements, providing both clean and artifact-contaminated recordings. The dataset supports the development and evaluation of artifact removal methods for low-density wearable EEG.",
+  "methods_description": "Six participants performed SSVEP tasks with visual stimulation at 2, 4 and 8 Hz. Each participant completed three static (artifact-free) trials and three trials with voluntary head/neck and eye movements per frequency. Data were recorded with an 8-channel BioWolf and IDUN Technologies wearable EEG device.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -16,7 +16,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "SSVEP"
@@ -76,8 +79,8 @@
     ".json",
     ".md",
     ".set",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "c3095da4bddbfc6b8266b9dacc36fc0cf9a790ab5ae4f72e50e04f2fc4d09f03"
+  "resource_type_general": "Dataset",
+  "source_hash": "58c403f151bc33daa8d79b2f009e4b35a143c6a1ce0d4971deec1b5c28f7b8c6"
 }
