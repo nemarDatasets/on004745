@@ -1,3 +1,9 @@
+1.0.2 2026-12-30
+  - task-unnamed_events.json: the level keys of the column value lose their "x" (x1 -> 1 to x10 -> 10), so that they match the event tables; the blank unit of value removed; unit "second" -> "s". The published file is kept byte for byte as sourcedata/task-unnamed_events.json.
+  - task-unnamed_eeg.json: new; TaskDescription from the README, MISCChannelCount 0, TriggerChannelCount 0.
+  - 6 sub-*/eeg/*_channels.tsv: type n/a -> EEG and units n/a -> uV.
+  - dataset_description.json: DatasetType "raw" added; BIDSVersion 1.8.0 -> 1.11.1; Version 1.0.0 -> 1.0.2.
+  - README.md: new section "NEMAR curation changes" at the end. No recording or event table changed.
 1.0.1 2023-09-08
   - Added Funding Info
 1.0.0 2023-09-08
